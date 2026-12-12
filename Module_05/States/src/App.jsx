@@ -107,14 +107,7 @@ function App() {
     course: "BCA"
   });
 
-  const updateStudent1 = () => {
-    setStudent({
-      ...student,
-      name: "Amit",
-      age: 21,
-      course: "MCA"
-    });
-  };
+  
 
   const [cart, setCart] = useState([]);
 
@@ -126,7 +119,6 @@ function App() {
     setCart(cart.filter((_, i) => i !== index));
   };
 
-  const [activeTab, setActiveTab] = useState("Home");
 
   
 
